@@ -1,0 +1,336 @@
+/* Global CSS styles - consistent font, background colour, heading colours across all pages */
+/* Reflecting UNEB's official identity (deep green, gold, and professional blue tones) */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f0;  /* Light, professional green-white background */
+    color: #1e2a2e;
+    line-height: 1.6;
+}
+
+.page-container {
+    max-width: 1300px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+}
+
+/* Header styling */
+header {
+    background: linear-gradient(135deg, #1a3b5d 0%, #2c5a2e 100%);
+    color: white;
+    border-bottom: 4px solid #f5b81b;
+}
+
+.header-title {
+    padding: 30px 40px 20px 40px;
+}
+
+.header-title h1 {
+    font-size: 2.2rem;
+    color: white;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.tagline {
+    font-size: 0.95rem;
+    opacity: 0.9;
+    font-style: italic;
+}
+
+/* Navigation styles: horizontal layout, no underlines, hover colour change */
+nav {
+    background-color: #1a2e1a;
+    padding: 0 40px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    padding: 0;
+}
+
+.nav-links li {
+    margin: 0;
+}
+
+.nav-links a {
+    display: inline-block;
+    padding: 14px 22px;
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    border-bottom: 3px solid transparent;
+}
+
+.nav-links a:hover {
+    color: #f5b81b;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-bottom-color: #f5b81b;
+}
+
+.nav-links a.active {
+    color: #f5b81b;
+    border-bottom-color: #f5b81b;
+    background-color: rgba(245, 184, 27, 0.1);
+}
+
+/* Main content area */
+main {
+    padding: 40px;
+    min-height: 500px;
+}
+
+/* Headings colours (UNEB identity) */
+h1, h2, h3 {
+    color: #1a3b5d;
+}
+
+h1 {
+    color: white;  /* override for header */
+}
+
+h2 {
+    font-size: 1.8rem;
+    margin: 20px 0 15px 0;
+    border-left: 5px solid #2c5a2e;
+    padding-left: 18px;
+}
+
+h3 {
+    font-size: 1.3rem;
+    margin: 20px 0 12px 0;
+    color: #2c5a2e;
+}
+
+/* Ordered list styling (5 steps) */
+.verification-steps {
+    background-color: #f9faf6;
+    padding: 25px 30px 25px 55px;
+    border-radius: 12px;
+    border-left: 5px solid #1a3b5d;
+    margin: 20px 0;
+}
+
+.verification-steps li {
+    margin: 12px 0;
+    font-size: 1rem;
+}
+
+/* Unordered list with square bullet points */
+.square-bullets {
+    list-style-type: square;
+    background-color: #fef9e6;
+    padding: 25px 30px 25px 55px;
+    border-radius: 12px;
+    border-left: 5px solid #f5b81b;
+    margin: 20px 0;
+}
+
+.square-bullets li {
+    margin: 10px 0;
+    font-size: 1rem;
+}
+
+/* Article styling (UNEB announcement) */
+.announcement {
+    background-color: #eef2f5;
+    padding: 25px;
+    border-radius: 12px;
+    margin: 30px 0;
+    border-top: 3px solid #1a3b5d;
+    border-bottom: 3px solid #2c5a2e;
+}
+
+.announcement h2 {
+    border-left: none;
+    padding-left: 0;
+    color: #b3421d;
+    margin-top: 0;
+}
+
+.announcement p {
+    margin: 15px 0;
+}
+
+/* Table styling for centres.html */
+.centres-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+    font-size: 0.95rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* Visible borders */
+.centres-table, .centres-table th, .centres-table td {
+    border: 1px solid #c0c9b6;
+}
+
+/* Table caption styling */
+.centres-table caption {
+    font-size: 0.9rem;
+    font-style: italic;
+    padding: 12px;
+    background-color: #e8ede0;
+    caption-side: top;
+    color: #1a3b5d;
+    font-weight: bold;
+    border: 1px solid #c0c9b6;
+    border-bottom: none;
+}
+
+/* Column headings - bold white text with distinct background */
+.centres-table th {
+    background-color: #1a3b5d;
+    color: white;
+    font-weight: bold;
+    padding: 14px 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 0.85rem;
+}
+
+/* Table cells padding */
+.centres-table td {
+    padding: 12px 10px;
+    vertical-align: top;
+}
+
+/* Alternating row background colours */
+.centres-table tbody tr:nth-child(even) {
+    background-color: #f4f7f0;  /* light alternating shade */
+}
+
+.centres-table tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+/* Hover effect for table rows */
+.centres-table tbody tr:hover {
+    background-color: #e0e8d8;
+    transition: 0.2s;
+}
+
+/* Cell spanning two columns example styling */
+.centres-table td[colspan="2"] {
+    background-color: #e2e9d6;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Centre note */
+.centre-note {
+    background-color: #f0f3ea;
+    padding: 18px;
+    border-radius: 8px;
+    border-left: 4px solid #2c5a2e;
+    margin: 20px 0;
+}
+
+/* Footer styles */
+footer {
+    background-color: #121f12;
+    color: #dddddd;
+    padding: 35px 40px 25px 40px;
+    margin-top: 40px;
+    border-top: 4px solid #f5b81b;
+}
+
+.footer-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.footer-contact {
+    flex: 2;
+    min-width: 250px;
+}
+
+.footer-contact h3 {
+    color: #f5b81b;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+.footer-contact p {
+    margin: 8px 0;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    color: #cccccc;
+}
+
+.footer-copyright {
+    flex: 1;
+    text-align: right;
+    min-width: 200px;
+    border-left: 1px solid #2c4a2c;
+    padding-left: 25px;
+}
+
+.footer-copyright p {
+    font-size: 0.85rem;
+    margin: 8px 0;
+}
+
+.disclaimer {
+    font-size: 0.75rem;
+    opacity: 0.7;
+    margin-top: 12px;
+}
+
+/* Note styling */
+.note {
+    background-color: #eef2fa;
+    padding: 10px 15px;
+    border-radius: 6px;
+    margin: 15px 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .nav-links {
+        flex-direction: column;
+        gap: 2px;
+    }
+    
+    .nav-links a {
+        display: block;
+        padding: 10px 15px;
+    }
+    
+    main {
+        padding: 20px;
+    }
+    
+    .footer-grid {
+        flex-direction: column;
+    }
+    
+    .footer-copyright {
+        text-align: left;
+        border-left: none;
+        padding-left: 0;
+    }
+    
+    .centres-table {
+        font-size: 0.8rem;
+    }
+    
+    .centres-table th, .centres-table td {
+        padding: 8px 5px;
+    }
+}
